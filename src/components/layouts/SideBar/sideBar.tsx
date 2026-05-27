@@ -29,6 +29,7 @@ const getMenuItems = (role?: string) => {
 
   return [
     { name: "Dashboard", href: "/user/dashboard", icon: Home },
+    { name: "Daftar Lowongan", href: "/user/jobs", icon: Briefcase },
     { name: "Riwayat Lamaran", href: "/user/applications", icon: FileText },
     { name: "Edit Profil", href: "/user/profile", icon: User },
   ];
